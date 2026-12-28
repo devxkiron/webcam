@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">PhoneCam</string>
+    <string name="status_waiting">Waiting for PC via USB (ADB)...</string>
+    <string name="status_connected">Connected to PC</string>
+    <string name="status_stopped">Stream stopped</string>
+    <string name="btn_flip_camera">Flip</string>
+    <string name="btn_torch">Flash</string>
+    <string name="btn_mute">Mic</string>
+    <string name="btn_toggle_stream">Start Server</string>
+</resources>

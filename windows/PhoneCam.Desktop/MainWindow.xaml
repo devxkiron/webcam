@@ -1,0 +1,149 @@
+<Window x:Class="PhoneCam.Desktop.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="PhoneCam"
+        Width="960"
+        Height="620"
+        MinWidth="780"
+        MinHeight="500"
+        Background="#0F172A"
+        Foreground="#F8FAFC"
+        StateChanged="Window_StateChanged"
+        Closing="Window_Closing">
+
+    <Grid Margin="14">
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="*" />
+            <ColumnDefinition Width="270" />
+        </Grid.ColumnDefinitions>
+
+        <!-- Live Preview -->
+        <Border Grid.Column="0"
+                Margin="0,0,14,0"
+                Background="#020617"
+                BorderBrush="#1E293B"
+                BorderThickness="1"
+                CornerRadius="8">
+            <Grid>
+                <Image x:Name="PreviewImage" Stretch="Uniform" />
+                <TextBlock x:Name="PreviewPlaceholder"
+                           HorizontalAlignment="Center"
+                           VerticalAlignment="Center"
+                           FontSize="14"
+                           Foreground="#64748B"
+                           TextAlignment="Center"
+                           Text="Plug in your Android phone via USB&#x0a;and open PhoneCam on your phone" />
+
+                <Border HorizontalAlignment="Left"
+                        VerticalAlignment="Top"
+                        Margin="10"
+                        Padding="10,5"
+                        Background="#CC0F172A"
+                        CornerRadius="6">
+                    <TextBlock x:Name="StatusText"
+                               FontSize="12"
+                               FontWeight="SemiBold"
+                               Foreground="#E2E8F0"
+                               Text="Waiting for USB..." />
+                </Border>
+            </Grid>
+        </Border>
+
+        <!-- Simple Controls -->
+        <Border Grid.Column="1"
+                Padding="14"
+                Background="#1E293B"
+                CornerRadius="8">
+            <StackPanel>
+                <TextBlock FontSize="17" FontWeight="Bold" Text="PhoneCam" />
+                <TextBlock x:Name="DeviceLabel"
+                           Margin="0,2,0,12"
+                           FontSize="12"
+                           Foreground="#94A3B8"
+                           Text="Auto-connect enabled" />
+
+                <CheckBox x:Name="AutoConnectCheck"
+                          IsChecked="True"
+                          Foreground="#CBD5E1"
+                          Content="Auto-connect over USB"
+                          Margin="0,0,0,8" />
+
+                <Grid Margin="0,0,0,8">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="95" />
+                        <ColumnDefinition Width="8" />
+                        <ColumnDefinition Width="*" />
+                    </Grid.ColumnDefinitions>
+                    <ComboBox x:Name="TransportCombo" Grid.Column="0" SelectionChanged="TransportCombo_SelectionChanged">
+                        <ComboBoxItem Content="USB" IsSelected="True" />
+                        <ComboBoxItem Content="Wi-Fi" />
+                    </ComboBox>
+                    <TextBox x:Name="WifiIpBox"
+                             Grid.Column="2"
+                             IsEnabled="False"
+                             Padding="6,4"
+                             Background="#0F172A"
+                             Foreground="#F8FAFC"
+                             BorderBrush="#334155"
+                             Text="192.168.1." />
+                </Grid>
+
+                <Button x:Name="BtnConnect"
+                        Height="36"
+                        FontWeight="SemiBold"
+                        Click="BtnConnect_Click"
+                        Content="Connect Now" />
+
+                <TextBlock Margin="0,14,0,6" FontSize="11" FontWeight="SemiBold" Foreground="#94A3B8" Text="CAMERA" />
+                <Grid>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*" />
+                        <ColumnDefinition Width="8" />
+                        <ColumnDefinition Width="*" />
+                    </Grid.ColumnDefinitions>
+                    <Button x:Name="BtnFlip" Grid.Column="0" Background="#334155" Click="BtnFlip_Click" Content="Flip" />
+                    <Button x:Name="BtnTorch" Grid.Column="2" Background="#334155" Click="BtnTorch_Click" Content="Flash: OFF" />
+                </Grid>
+
+                <Grid Margin="0,8,0,0">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*" />
+                        <ColumnDefinition Width="8" />
+                        <ColumnDefinition Width="*" />
+                    </Grid.ColumnDefinitions>
+                    <Button x:Name="BtnRotate" Grid.Column="0" Background="#334155" Click="BtnRotate_Click" Content="Rotate: 180°" />
+                    <Button x:Name="BtnMirror" Grid.Column="2" Background="#334155" Click="BtnMirror_Click" Content="Mirror: OFF" />
+                </Grid>
+
+                <ComboBox x:Name="ResolutionCombo" Margin="0,8,0,0" SelectionChanged="ResolutionCombo_SelectionChanged">
+                    <ComboBoxItem Content="720p · 30 fps" IsSelected="True" Tag="1280x720x30" />
+                    <ComboBoxItem Content="720p · 60 fps" Tag="1280x720x60" />
+                    <ComboBoxItem Content="1080p · 30 fps" Tag="1920x1080x30" />
+                </ComboBox>
+
+                <TextBlock Margin="0,16,0,6" FontSize="11" FontWeight="SemiBold" Foreground="#94A3B8" Text="MICROPHONE" />
+                <ComboBox x:Name="AudioDeviceCombo" SelectionChanged="AudioDeviceCombo_SelectionChanged" />
+                <Button x:Name="BtnMute"
+                        Margin="0,8,0,0"
+                        Background="#334155"
+                        Click="BtnMute_Click"
+                        Content="Mute Mic" />
+
+                <TextBlock Margin="0,16,0,6" FontSize="11" FontWeight="SemiBold" Foreground="#94A3B8" Text="STATUS" />
+                <Border Padding="10" Background="#0F172A" CornerRadius="6">
+                    <StackPanel>
+                        <TextBlock x:Name="VirtualCamStatus" FontSize="12" Text="Virtual Camera: Checking..." />
+                        <Button x:Name="BtnRegisterVcam"
+                                Margin="0,6,0,0"
+                                Padding="8,5"
+                                FontSize="11"
+                                Visibility="Collapsed"
+                                Click="BtnRegisterVcam_Click"
+                                Content="Enable Virtual Camera" />
+                        <TextBlock x:Name="VirtualMicStatus" Margin="0,6,0,0" FontSize="12" Text="Virtual Mic: Checking..." />
+                    </StackPanel>
+                </Border>
+            </StackPanel>
+        </Border>
+    </Grid>
+</Window>

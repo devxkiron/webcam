@@ -1,0 +1,10 @@
+{
+	"InstallScripts" : 
+	[
+		"C:/Projects/webcam/windows/build-native/cmake_install.cmake",
+		"C:/Projects/webcam/windows/build-native/PhoneCam.VirtualCam/cmake_install.cmake",
+		"C:/Projects/webcam/windows/build-native/PhoneCam.MFVirtualCam/cmake_install.cmake",
+		"C:/Projects/webcam/windows/build-native/PhoneCam.Decoder/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

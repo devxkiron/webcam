@@ -1,0 +1,24 @@
+# Visual Studio / Build outputs
+bin/
+obj/
+.vs/
+*.user
+*.suo
+x64/
+Win32/
+Release/
+Debug/
+
+# Android / Gradle
+android/.gradle/
+android/local.properties
+android/.idea/
+android/app/build/
+android/build/
+*.apk
+*.aab
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db

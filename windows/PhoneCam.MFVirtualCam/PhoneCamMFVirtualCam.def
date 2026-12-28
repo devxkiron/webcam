@@ -1,0 +1,8 @@
+LIBRARY PhoneCamMFVirtualCam
+EXPORTS
+    DllGetClassObject          PRIVATE
+    DllCanUnloadNow            PRIVATE
+    DllRegisterServer          PRIVATE
+    DllUnregisterServer        PRIVATE
+    PhoneCam_StartMFVirtualCam PRIVATE
+    PhoneCam_StopMFVirtualCam  PRIVATE

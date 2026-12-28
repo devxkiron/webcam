@@ -1,0 +1,8 @@
+C:/Projects/webcam/windows/build-native/CMakeFiles/ALL_BUILD.dir
+C:/Projects/webcam/windows/build-native/CMakeFiles/ZERO_CHECK.dir
+C:/Projects/webcam/windows/build-native/PhoneCam.VirtualCam/CMakeFiles/PhoneCamVirtualCam.dir
+C:/Projects/webcam/windows/build-native/PhoneCam.VirtualCam/CMakeFiles/ALL_BUILD.dir
+C:/Projects/webcam/windows/build-native/PhoneCam.MFVirtualCam/CMakeFiles/PhoneCamMFVirtualCam.dir
+C:/Projects/webcam/windows/build-native/PhoneCam.MFVirtualCam/CMakeFiles/ALL_BUILD.dir
+C:/Projects/webcam/windows/build-native/PhoneCam.Decoder/CMakeFiles/PhoneCamDecoder.dir
+C:/Projects/webcam/windows/build-native/PhoneCam.Decoder/CMakeFiles/ALL_BUILD.dir

@@ -1,0 +1,32 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="C:\Projects\webcam\windows\PhoneCam.MFVirtualCam\DllMain.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Projects\webcam\windows\PhoneCam.MFVirtualCam\MFVirtualCamSource.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="C:\Projects\webcam\windows\PhoneCam.MFVirtualCam\MFVirtualCamSource.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="C:\Projects\webcam\windows\PhoneCam.MFVirtualCam\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="C:\Projects\webcam\windows\PhoneCam.MFVirtualCam\PhoneCamMFVirtualCam.def">
+      <Filter>Source Files</Filter>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{FECDB97E-2761-30BB-83DD-E84F8B7265D5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{EF28FE9D-4168-3E20-9BE7-C2E531DBE70A}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>
